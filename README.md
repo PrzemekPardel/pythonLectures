@@ -44,12 +44,6 @@ Każdy plik jest samodzielnym skryptem:
 python partW1/2_numbers.py
 ```
 
-Skrypt `partW2/4_modules.py` importuje moduł `tmp` z katalogu `partW2/pack`, dlatego ten katalog musi znajdować się na ścieżce wyszukiwania modułów:
-
-```bash
-PYTHONPATH=partW2/pack python partW2/4_modules.py
-```
-
-W PyCharm ten sam efekt daje oznaczenie katalogu `pack` jako *Sources Root*.
+Skrypt `partW2/4_modules.py` importuje moduł `tmp` z pakietu `pack` (`from pack.tmp import *`). Pakiet leży w tym samym katalogu co skrypt, więc import działa niezależnie od katalogu, z którego skrypt zostanie uruchomiony.
 
 Najlepsze efekty daje wykonywanie kodu fragmentami w środowisku interaktywnym (PyCharm, VS Code, JupyterLab) i samodzielne modyfikowanie przykładów.
